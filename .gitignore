@@ -73,11 +73,9 @@ Icon?
 .yarn/
 yarn.lock
 
-# release
-package.json-e
-session.ts-e
-CHANGELOG.ignore.md
-
 # nix related
 .direnv
 .envrc
+
+# Added by Manus
+/.nvmrc
